@@ -5,9 +5,13 @@
 ```bash
 git clone https://github.com/code-is-magic/markers.git
 cd markers
-make venv
-make deps
+make up
 ```
+
+The repository follows [template-core](https://github.com/Richard-Lynch/template-core):
+[REPO.md](REPO.md) maps it and lists the required checks. The host needs Docker, Python 3 and Node.js;
+every target runs in the devcontainer. To work without it, run `uv sync --extra dev`, then the commands
+in `project.mk`.
 
 ## Development workflow
 
@@ -18,7 +22,7 @@ make deps
 make test
 
 # With coverage
-make test:cov
+make test-cov
 
 # Full matrix (Python 3.10–3.14)
 tox

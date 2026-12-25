@@ -360,7 +360,7 @@ class MaxLen(Marker):
 MaxLen(limit=100)          # ok
 MaxLen(limit="oops")       # type error: str is not int
 MaxLen()                   # type error: missing 'limit'
-MaxLen(limti=100)          # type error: no param 'limti'
+MaxLen(limits=100)         # type error: no param 'limits'
 ```
 
 **BaseMixin descriptors** — `.fields`, `.methods`, `.members` are typed as `dict[str, MemberInfo]` on any class using a group mixin. Full dict operations (`.items()`, `.keys()`, `.values()`, indexing) work without casts:

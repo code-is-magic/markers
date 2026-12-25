@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v2.3.1
+_src_path: gh:Richard-Lynch/template-core
+codeowners: '@code-is-magic/maintainers'
+description: 'Lightweight class introspection toolkit: typed markers, annotated fields
+    and methods, metadata via MRO-walking descriptors'
+project_name: markers
+repo_owner: code-is-magic
+stacks: []

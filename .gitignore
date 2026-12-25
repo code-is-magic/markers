@@ -1,3 +1,16 @@
+# managed by template-core (each stack ignores its own build output in <stack>/.gitignore)
+.env
+*.rej
+*.orig
+.DS_Store
+.claude/settings.local.json
+# local-only directories: only their PURPOSE.md is committed
+/logs/*
+!/logs/PURPOSE.md
+/data/*
+!/data/PURPOSE.md
+
+# --- project-specific ---
 # Python
 __pycache__/
 *.py[cod]
@@ -36,9 +49,5 @@ coverage.xml
 # ruff
 .ruff_cache/
 
-# claude
-.claude/
-
 # OS
-.DS_Store
 Thumbs.db

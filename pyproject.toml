@@ -57,6 +57,10 @@ Changelog = "https://github.com/code-is-magic/markers/blob/main/CHANGELOG.md"
 [tool.hatch.build.targets.wheel]
 packages = ["src/markers"]
 
+# The package's own files only: the rest of the repository is development tooling.
+[tool.hatch.build.targets.sdist]
+include = ["/src/markers", "/tests/*.py", "/examples/*.py", "/CHANGELOG.md", "/CONTRIBUTING.md", "/tox.ini", "/uv.lock"]
+
 # --- Ruff ---
 
 [tool.ruff]

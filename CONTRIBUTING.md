@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-git clone https://github.com/Richard-Lynch/markers.git
+git clone https://github.com/code-is-magic/markers.git
 cd markers
 make venv
 make deps

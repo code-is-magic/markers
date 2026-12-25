@@ -50,9 +50,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Richard-Lynch/markers"
-Repository = "https://github.com/Richard-Lynch/markers"
-Changelog = "https://github.com/Richard-Lynch/markers/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/code-is-magic/markers"
+Repository = "https://github.com/code-is-magic/markers"
+Changelog = "https://github.com/code-is-magic/markers/blob/main/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/markers"]

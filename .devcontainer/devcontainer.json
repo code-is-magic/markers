@@ -21,6 +21,7 @@
       "extensions": [
         "tamasfe.even-better-toml"
       ],
+      // Which interpreter is in .vscode/settings.json: the same file on the host and in here.
       "settings": {
         "editor.formatOnSave": true
       }
